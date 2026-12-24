@@ -4,6 +4,7 @@
 [![Streamlit 1.32+](https://img.shields.io/badge/Streamlit-1.32+-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
 [![Gemini](https://img.shields.io/badge/Google_Gemini-API_v1-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
 [![Groq](https://img.shields.io/badge/Groq-Llama_3-f55036?style=for-the-badge&logo=groq&logoColor=white)](https://groq.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 > **Full-spectrum institutional-grade trading terminal** — Featuring 9 high-performance analytical engines, real-time AI forecasting ensembles, sentiment NLP pipelines, Black-Scholes options Greeks, multi-strategy backtesting, portfolio simulation, and a dynamic PDF briefing builder. Designed with custom dark-space aesthetics, glassmorphism, and zero cloud database dependencies.
 
@@ -153,3 +154,12 @@ The terminal queries high-frequency feeds using standard Yahoo Finance symbols:
   <b>PROSPER VISTA v3.0 © 2026 · QUANTITATIVE TERMINAL PLATFORM</b><br>
   Built with ❤️ for Modern Investors 
 </p>
+
+
+## License
+
+Original ProsperVista contributions are licensed under the [MIT License](LICENSE). Copyright (c) 2026 Dhruv Bijapur. Third-party libraries, market data, news content and AI services retain their own terms; see [Third-party notices](THIRD_PARTY_NOTICES.md).
+
+## Financial disclaimer
+
+ProsperVista is intended for research and educational purposes, not personalized investment advice. Predictions, backtests and simulated returns do not guarantee future performance. Independently verify financial information before making decisions.
